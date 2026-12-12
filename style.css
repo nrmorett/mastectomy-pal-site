@@ -1,0 +1,34 @@
+/* Mastectomy Pal site. System fonts only, no external requests. */
+:root {
+  --ink: #2b2230; --soft: #5d5262; --line: #e6dde3; --bg: #fbf8f7;
+  --card: #ffffff; --accent: #8a3d5c; --note: #fff6e0; --noteline: #e8c76a;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --ink: #f1e9ee; --soft: #c2b5bd; --line: #3b3239; --bg: #1c171b;
+          --card: #251f24; --accent: #e59ab8; --note: #3a3120; --noteline: #a8892f; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+header { border-bottom: 1px solid var(--line); background: var(--card); }
+nav { max-width: 760px; margin: 0 auto; padding: 12px 20px; display: flex; flex-wrap: wrap; gap: 6px 18px; }
+nav a { color: var(--soft); text-decoration: none; font-size: 15px; font-weight: 500; }
+nav a[aria-current="page"], nav a:hover { color: var(--accent); }
+main { max-width: 760px; margin: 0 auto; padding: 28px 20px 48px; }
+h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 16px; }
+h2 { font-size: 1.3rem; margin: 36px 0 8px; padding-top: 8px; border-top: 1px solid var(--line); }
+h3 { font-size: 1.08rem; margin: 24px 0 6px; }
+a { color: var(--accent); }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .9em; }
+pre { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 12px; overflow-x: auto; }
+aside { border-radius: 12px; padding: 4px 18px; margin: 20px 0; }
+aside.box { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--accent); }
+aside.note { background: var(--note); border: 1px solid var(--noteline); font-size: 15px; }
+.table { overflow-x: auto; margin: 16px 0; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; }
+th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+th { background: var(--card); }
+li { margin: 4px 0; }
+footer { border-top: 1px solid var(--line); color: var(--soft); font-size: 14px; }
+footer p { max-width: 760px; margin: 0 auto; padding: 16px 20px 32px; }
